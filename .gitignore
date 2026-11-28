@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+runs/
+journal/
+data/
+feedback/
+*.log
+.DS_Store
